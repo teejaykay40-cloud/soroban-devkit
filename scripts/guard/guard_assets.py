@@ -25,6 +25,8 @@ import subprocess
 import sys
 import xml.etree.ElementTree as ET
 
+import utils.transport
+import utils.session
 SUPPORTED = {".woff2", ".woff", ".ttf", ".otf", ".eot", ".svg"}
 WOFF2_MAGIC = b"wOF2"
 WOFF_MAGIC = b"wOFF"
